@@ -26,8 +26,8 @@ Welcome to the bc-wps wiki!
   
 ## Development Foci
 
-1: preserve backward compatibility
+1. preserve backward compatibility
 2. review code, find bugs, increase test coverage
 3. avoid code duplication, extract common code and move into bc-wps-commons
-4: check error handling, make sure WPS-conform codes are used in error responses
+4. check error handling, make sure WPS-conform codes are used in error responses
 
