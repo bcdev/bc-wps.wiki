@@ -28,3 +28,5 @@ Welcome to the bc-wps wiki!
 3. avoid code duplication, extract common code and move into bc-wps-commons
 4. check error handling, make sure WPS-conform codes are used in error responses
 
+## Current Architecture
+![architecture](https://github.com/bcdev/bc-wps/blob/master/20160113_183334.jpg)
