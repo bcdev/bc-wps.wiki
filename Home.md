@@ -20,10 +20,7 @@ Welcome to the bc-wps wiki!
 - copy JaxRsWpsService and rename into SpringRootWpsService (may be better to move into separate package "spring")
 - add new module tao-wps (will later move into TAO code base),
   implement backend TaoSpringRootWpsServiceInstance extending com.bc.wps.WpsServiceInstance
-
-
-  
-  
+ 
 ## Development Foci
 
 1. preserve backward compatibility
